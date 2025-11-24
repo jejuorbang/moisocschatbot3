@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모이소 고객 CS 챗봇</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>모이소 고객 CS 챗봇</h1>
+            <p class="subtitle">고객 문의사항을 입력하시면 적절한 답변을 제공해드립니다</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h2>고객 클레임 / 문의사항 입력</h2>
+                <textarea
+                    id="customerInput"
+                    placeholder="고객의 클레임이나 문의사항을 입력해주세요..."
+                    rows="6"
+                ></textarea>
+                <button id="submitBtn" onclick="getResponse()">답변 받기</button>
+            </div>
+
+            <div class="loading-section" id="loadingSection" style="display: none;">
+                <div class="spinner"></div>
+                <p>답변을 생성하고 있습니다...</p>
+            </div>
+
+            <div class="output-section" id="outputSection" style="display: none;">
+                <h2>적절한 답변 예시</h2>
+                <div id="responseOutput" class="response-box"></div>
+                <button class="reset-btn" onclick="resetForm()">새로운 문의 입력</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 모이소. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
